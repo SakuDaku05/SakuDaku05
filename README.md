@@ -120,4 +120,4 @@ https://github.com/user-attachments/files/29396435/Phillip-Phillips-Gone-Gone-Go
   <p><i>"See ya later!"</i></p>
   <img src="jump.gif" alt="Spidey Jump Goodbye" width="50%" style="border-radius: 10px;" />
 </div>
-[![SakuDaku05's GitHub Grand Prix card](https://f1-card.vercel.app/api/banner/SakuDaku05.png)](https://f1-card.vercel.app/driver/SakuDaku05)
+
